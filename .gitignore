@@ -3,3 +3,16 @@ __pycache__/
 .env
 .venv/
 *.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
